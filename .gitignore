@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Backup files
+*.bak
+*.old
+*.tmp
+
+# Logs
+*.log
+
+# Virtual machine images
+*.iso
+*.qcow2
+*.img
+*.img.gz
+
+# Packet captures - review separately
+*.pcap
+*.pcapng
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store

@@ -1,0 +1,102 @@
+{
+    "timestamp": "2026-12-26T13:59:07.636992+00:00",
+    "overall": "PASS",
+    "health": {
+        "interfaces": [
+            {
+                "name": "br-lan",
+                "state": "up",
+                "carrier": "1",
+                "mac": "52:54:00:12:34:10"
+            },
+            {
+                "name": "eth0",
+                "state": "up",
+                "carrier": "1",
+                "mac": "52:54:00:12:34:10"
+            },
+            {
+                "name": "eth1",
+                "state": "up",
+                "carrier": "1",
+                "mac": "52:54:00:12:34:11"
+            }
+        ],
+        "uptime": 5482.18,
+        "load": "0.20 0.14 0.14 1/90 21078",
+        "route": "default via 10.20.0.2 dev eth1  src 10.20.0.15 ",
+        "internet": "UP"
+    },
+    "counters": {
+        "br-lan": {
+            "rx_bytes": 1374591017,
+            "tx_bytes": 1154750028,
+            "rx_packets": 129496,
+            "tx_packets": 797482,
+            "rx_errors": 0,
+            "tx_errors": 0,
+            "rx_dropped": 0,
+            "tx_dropped": 2
+        },
+        "eth1": {
+            "rx_bytes": 10737310,
+            "tx_bytes": 4714766,
+            "rx_packets": 40073,
+            "tx_packets": 30772,
+            "rx_errors": 0,
+            "tx_errors": 0,
+            "rx_dropped": 0,
+            "tx_dropped": 0
+        }
+    },
+    "rates": {
+        "br-lan": {
+            "rx_mbps": 0.0,
+            "rx_pps": 0.0,
+            "tx_mbps": 0.0,
+            "tx_pps": 0.0
+        },
+        "eth1": {
+            "rx_mbps": 0.013375789102265053,
+            "rx_pps": 10.77046927203916,
+            "tx_mbps": 0.011092449616592752,
+            "tx_pps": 8.78643545876879
+        }
+    },
+    "deltas": {
+        "br-lan": {
+            "rx_errors": 0,
+            "tx_errors": 0,
+            "rx_dropped": 0,
+            "tx_dropped": 0
+        },
+        "eth1": {
+            "rx_errors": 0,
+            "tx_errors": 0,
+            "rx_dropped": 0,
+            "tx_dropped": 0
+        }
+    },
+    "checks": {
+        "overall": "PASS",
+        "items": [
+            {
+                "level": "PASS",
+                "message": "br-lan: link is up and carrier is present"
+            },
+            {
+                "level": "PASS",
+                "message": "eth1: link is up and carrier is present"
+            },
+            {
+                "level": "PASS",
+                "message": "Default route is configured through eth1"
+            },
+            {
+                "level": "PASS",
+                "message": "External HTTP connectivity is working"
+            }
+        ]
+    },
+    "sampling_interval_seconds": 3.528165675998025
+}
